@@ -1,0 +1,6 @@
+
+@layer components {
+    .login-nav-link {
+        @apply text-white bg-brownish p-2 rounded-2xl hover:scale-105 transition-transform cursor-pointer hover:text-brownish hover:bg-off-white border-2 border-brownish;
+    }
+}
